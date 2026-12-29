@@ -75,7 +75,7 @@ function a2_name_injection() {
   post('WebAppDownloadFile', JSON.stringify({
     requestId: 'a2-3',
     url: 'data:text/plain;base64,dGVzdA==',
-    file_name: '../../../RuStore.apk'
+    file_name: '../../../../test.txt'
   }));
   log('Ожидание (если fix работает): имя санитизируется в .._.._databases_main.db, файл в Downloads.');
 }
